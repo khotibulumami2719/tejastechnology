@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tejas Technology — Solusi Manufaktur Industri</title>
+  <meta name="description" content="Tejas Technology — SM3: Smart Machine Maintenance Monitor. Solusi monitoring mesin industri, prediktif maintenance, dan keamanan jarak manusia-mesin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CUSTOM CURSOR -->
+  <div class="cursor-glow"></div>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress"></div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar glass" id="navbar">
+    <div class="container nav-inner">
+      <div class="nav-brand">
+        <img src="../hikari-dea-frontend/src/assets/logo.png" alt="Logo" class="nav-logo" onerror="this.style.display='none'" />
+        <div>
+          <div class="nav-name">Tejas Technology</div>
+          <div class="nav-tagline">Smart Industrial Monitoring</div>
+        </div>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#about" class="magnetic">Tentang Kami</a></li>
+        <li><a href="#products" class="magnetic">Produk</a></li>
+        <li><a href="#why-us" class="magnetic">Keunggulan</a></li>
+        <li><a href="#gallery" class="magnetic">Dokumentasi</a></li>
+        <li><a href="#contact" class="magnetic">Kontak</a></li>
+      </ul>
+      <a href="#contact" class="btn-nav magnetic">Hubungi Kami</a>
+      <button class="nav-toggle" id="navToggle">☰</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <canvas id="particles-canvas" class="hero-canvas"></canvas>
+    <div class="hero-bg"></div>
+    <div class="container hero-content">
+      <div class="hero-text-content">
+        <div class="hero-badge reveal">
+          <span class="pulse-dot"></span> Smart Industrial Monitoring
+        </div>
+        <h1 class="hero-title reveal">
+          Monitoring Mesin Cerdas<br />
+          <span class="gradient-text">SM3 — Smart Module</span>
+        </h1>
+        <p class="hero-desc reveal">
+          Tejas Technology menghadirkan SM3 (Smart Machine Maintenance Monitor) — perangkat
+          monitoring mesin industri berbasis IoT yang ringan dan powerful. Pantau kondisi
+          mesin, prediksi kebutuhan maintenance, dan jaga keamanan operator secara real-time.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="#products" class="btn-primary magnetic glow-effect">Kenali SM3</a>
+          <a href="#contact" class="btn-outline magnetic">Minta Demo Gratis</a>
+        </div>
+        <div class="hero-stats reveal">
+          <div class="stat-item">
+            <div class="stat-num counter" data-target="10">0</div>
+            <div class="stat-label">Tahun Pengalaman</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-num counter" data-target="200">0</div>
+            <div class="stat-label">Proyek Selesai</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-num counter" data-target="50">0</div>
+            <div class="stat-label">Klien Puas</div>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <div class="stat-num counter" data-target="100">0</div>
+            <div class="stat-label">Garansi Kualitas</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll ke bawah</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="section-badge reveal">Tentang Kami</div>
+          <h2 class="section-title reveal">Inovasi Monitoring Mesin Industri yang Lebih Cerdas</h2>
+          <p class="section-desc reveal">
+            Tejas Technology adalah perusahaan teknologi yang berfokus pada
+            pengembangan solusi monitoring mesin industri. Produk unggulan kami, SM3
+            (Smart Machine Maintenance Monitor), adalah perangkat seperti HMI versi lite
+            yang dirancang untuk kemudahan dan efisiensi.
+          </p>
+          <p class="section-desc reveal">
+            SM3 memungkinkan Anda memantau kondisi mesin secara real-time, memprediksi
+            kebutuhan maintenance, dan memastikan keamanan jarak antara operator dengan mesin
+            — semua dalam satu perangkat yang compact dan mudah diintegrasikan.
+          </p>
+          <div class="about-features reveal">
+            <div class="feature-item">
+              <span class="feature-icon glow-text">✓</span>
+              <span>Monitoring kondisi mesin secara real-time</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon glow-text">✓</span>
+              <span>Prediksi maintenance otomatis berbasis data</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon glow-text">✓</span>
+              <span>Sensor jarak keamanan manusia-mesin</span>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon glow-text">✓</span>
+              <span>Desain compact & mudah diintegrasikan</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-visual">
+          <div class="about-card-grid">
+            <div class="about-card glass tilt reveal">
+              <div class="about-card-icon">⚙️</div>
+              <div class="about-card-title">Presisi Tinggi</div>
+              <div class="about-card-desc">Toleransi dimensi ketat sesuai standar industri</div>
+            </div>
+            <div class="about-card glass tilt reveal">
+              <div class="about-card-icon">🔬</div>
+              <div class="about-card-title">Quality Control</div>
+              <div class="about-card-desc">Setiap produk melalui pengujian ketat sebelum pengiriman</div>
+            </div>
+            <div class="about-card glass tilt reveal">
+              <div class="about-card-icon">🚀</div>
+              <div class="about-card-title">On-Time Delivery</div>
+              <div class="about-card-desc">Komitmen penyelesaian proyek tepat waktu</div>
+            </div>
+            <div class="about-card glass tilt reveal">
+              <div class="about-card-icon">🛠️</div>
+              <div class="about-card-title">After Sales</div>
+              <div class="about-card-desc">Dukungan teknis dan spare part tersedia</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products section" id="products">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Produk Unggulan</div>
+        <h2 class="section-title">SM3 — Smart Machine Maintenance Monitor</h2>
+        <p class="section-subtitle">Perangkat monitoring mesin industri seperti HMI versi lite — ringan, powerful, dan mudah diintegrasikan ke berbagai jenis mesin</p>
+      </div>
+
+      <div class="products-grid sm3-grid">
+
+        <div class="product-card glass tilt featured reveal">
+          <div class="product-featured-badge pulse-anim">🚀 Produk Utama</div>
+          <div class="product-icon-wrap">
+            <div class="product-icon">📊</div>
+          </div>
+          <div class="product-badge">Real-Time Monitoring</div>
+          <h3 class="product-name">Monitoring Mesin</h3>
+          <p class="product-desc">
+            Pantau kondisi mesin secara real-time melalui dashboard intuitif.
+            SM3 menampilkan data performa mesin seperti suhu, getaran, RPM,
+            tekanan, dan status operasional dalam satu layar yang mudah dibaca.
+          </p>
+          <ul class="product-specs">
+            <li>Dashboard real-time dengan visualisasi data</li>
+            <li>Monitoring multi-parameter (suhu, getaran, RPM)</li>
+            <li>Alert & notifikasi otomatis saat anomali</li>
+            <li>Compact display seperti HMI lite</li>
+            <li>Konektivitas IoT (WiFi / RS485 / Modbus)</li>
+          </ul>
+          <a href="#contact" class="product-cta magnetic">Minta Demo →</a>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="product-card glass tilt reveal">
+          <div class="product-icon-wrap">
+            <div class="product-icon">🔧</div>
+          </div>
+          <div class="product-badge">Predictive Maintenance</div>
+          <h3 class="product-name">Prediksi Maintenance</h3>
+          <p class="product-desc">
+            SM3 menganalisis pola data operasional mesin untuk memprediksi kapan
+            mesin membutuhkan perawatan, sehingga Anda dapat menjadwalkan
+            maintenance sebelum terjadi kerusakan.
+          </p>
+          <ul class="product-specs">
+            <li>Algoritma prediksi berbasis data historis</li>
+            <li>Notifikasi jadwal maintenance otomatis</li>
+            <li>Mengurangi downtime hingga 60%</li>
+            <li>Laporan kondisi mesin berkala</li>
+            <li>Integrasi dengan sistem CMMS</li>
+          </ul>
+          <a href="#contact" class="product-cta magnetic">Minta Demo →</a>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="product-card glass tilt reveal">
+          <div class="product-icon-wrap">
+            <div class="product-icon">🛡️</div>
+          </div>
+          <div class="product-badge">Safety Distance</div>
+          <h3 class="product-name">Keamanan Jarak Operator</h3>
+          <p class="product-desc">
+            Fitur sensor jarak terintegrasi pada SM3 memastikan keamanan operator
+            dengan memantau jarak aman antara manusia dan mesin yang sedang
+            beroperasi secara real-time.
+          </p>
+          <ul class="product-specs">
+            <li>Sensor proximity jarak manusia-mesin</li>
+            <li>Alarm otomatis saat jarak tidak aman</li>
+            <li>Auto-stop mesin dalam kondisi darurat</li>
+            <li>Log data keamanan untuk audit</li>
+            <li>Sesuai standar keselamatan industri</li>
+          </ul>
+          <a href="#contact" class="product-cta magnetic">Minta Demo →</a>
+          <div class="card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why-us section" id="why-us">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Mengapa Kami</div>
+        <h2 class="section-title">Keunggulan SM3 dari Tejas Technology</h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card glass tilt reveal">
+          <div class="why-num">01</div>
+          <h3>Pengalaman Terbukti</h3>
+          <p>Lebih dari 10 tahun melayani industri otomotif, elektronik, dan manufaktur umum di Indonesia.</p>
+        </div>
+        <div class="why-card glass tilt reveal">
+          <div class="why-num">02</div>
+          <h3>Desain Custom</h3>
+          <p>Setiap mesin dirancang khusus sesuai kebutuhan dan spesifikasi unik dari masing-masing klien.</p>
+        </div>
+        <div class="why-card glass tilt reveal">
+          <div class="why-num">03</div>
+          <h3>Standar Kualitas Tinggi</h3>
+          <p>Proses produksi mengikuti standar ISO dengan quality control ketat di setiap tahap pengerjaan.</p>
+        </div>
+        <div class="why-card glass tilt reveal">
+          <div class="why-num">04</div>
+          <h3>Harga Kompetitif</h3>
+          <p>Memberikan nilai terbaik untuk investasi Anda tanpa mengorbankan kualitas dan keandalan produk.</p>
+        </div>
+        <div class="why-card glass tilt reveal">
+          <div class="why-num">05</div>
+          <h3>Dukungan Teknis</h3>
+          <p>Tim teknisi siap memberikan instalasi, training operator, dan maintenance berkala.</p>
+        </div>
+        <div class="why-card glass tilt reveal">
+          <div class="why-num">06</div>
+          <h3>Pengiriman Tepat Waktu</h3>
+          <p>Manajemen proyek terstruktur memastikan setiap mesin selesai dan terkirim sesuai jadwal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY / DOKUMENTASI -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Portofolio & Bukti Nyata</div>
+        <h2 class="section-title">Dokumentasi Proyek</h2>
+        <p class="section-subtitle">Kumpulan video dan foto dokumentasi presentasi serta implementasi sistem monitoring SM3 (Tugas Economic Survival President University).</p>
+      </div>
+
+      <div class="gallery-grid">
+        <!-- Video 1 -->
+        <div class="gallery-item glass tilt reveal">
+          <div class="media-container">
+            <!-- TARUH FILE VIDEO ANDA DI FOLDER "dokumentasi" DENGAN NAMA "video-1.mp4" -->
+            <video controls poster="https://placehold.co/600x400/0a0f1e/3B82F6?text=Video+Presentasi+1">
+              <source src="dokumentasi/video-1.mp4" type="video/mp4">
+              Browser Anda tidak mendukung tag video.
+            </video>
+          </div>
+          <div class="gallery-caption">
+            <h3>Presentasi Konsep SM3</h3>
+            <p>Penjelasan detail fitur dan manfaat sistem.</p>
+          </div>
+        </div>
+
+        <!-- Image 1 -->
+        <div class="gallery-item glass tilt reveal">
+          <div class="media-container">
+            <!-- TARUH FILE FOTO ANDA DI FOLDER "dokumentasi" DENGAN NAMA "foto-1.jpg" -->
+            <img src="dokumentasi/foto-1.jpg" onerror="this.src='https://placehold.co/600x400/0a0f1e/3B82F6?text=Belum+Ada+Foto+1'" alt="Dokumentasi 1">
+            <div class="media-overlay"><span class="zoom-icon">🔍</span></div>
+          </div>
+          <div class="gallery-caption">
+            <h3>Desain Prototype</h3>
+            <p>Mockup awal dari perangkat keras SM3.</p>
+          </div>
+        </div>
+
+        <!-- Image 2 -->
+        <div class="gallery-item glass tilt reveal">
+          <div class="media-container">
+            <!-- TARUH FILE FOTO ANDA DI FOLDER "dokumentasi" DENGAN NAMA "foto-2.jpg" -->
+            <img src="dokumentasi/foto-2.jpg" onerror="this.src='https://placehold.co/600x400/0a0f1e/3B82F6?text=Belum+Ada+Foto+2'" alt="Dokumentasi 2">
+            <div class="media-overlay"><span class="zoom-icon">🔍</span></div>
+          </div>
+          <div class="gallery-caption">
+            <h3>Uji Coba Sensor</h3>
+            <p>Testing sensor proximity jarak aman.</p>
+          </div>
+        </div>
+
+        <!-- Video 2 -->
+        <div class="gallery-item glass tilt reveal">
+          <div class="media-container">
+            <!-- TARUH FILE VIDEO ANDA DI FOLDER "dokumentasi" DENGAN NAMA "video-2.mp4" -->
+            <video controls poster="https://placehold.co/600x400/0a0f1e/3B82F6?text=Video+Simulasi">
+              <source src="dokumentasi/video-2.mp4" type="video/mp4">
+              Browser Anda tidak mendukung tag video.
+            </video>
+          </div>
+          <div class="gallery-caption">
+            <h3>Simulasi Dashboard</h3>
+            <p>Demo real-time monitoring pada dashboard.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner reveal">
+    <div class="container cta-inner glass">
+      <div class="cta-text">
+        <h2>Siap Monitoring Mesin Anda Lebih Cerdas?</h2>
+        <p>Coba SM3 dan rasakan kemudahan monitoring mesin industri secara real-time. Demo gratis, tanpa komitmen.</p>
+      </div>
+      <a href="#contact" class="btn-primary btn-large magnetic glow-effect">Hubungi Kami Sekarang</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <div class="section-badge">Kontak</div>
+        <h2 class="section-title">Hubungi Kami</h2>
+        <p class="section-subtitle">Kami siap membantu Anda menemukan solusi manufaktur yang tepat</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item">
+            <div class="contact-icon glass-icon">📍</div>
+            <div>
+              <div class="contact-label">Alamat</div>
+              <div class="contact-value">Indonesia</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon glass-icon">📞</div>
+            <div>
+              <div class="contact-label">Telepon</div>
+              <div class="contact-value">+62 xxx-xxxx-xxxx</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon glass-icon">✉️</div>
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">info@tejastechnology.com</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon glass-icon">🕐</div>
+            <div>
+              <div class="contact-label">Jam Operasional</div>
+              <div class="contact-value">Senin – Jumat: 08.00 – 17.00 WIB</div>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form glass reveal" id="contactForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Nama Lengkap</label>
+              <input type="text" placeholder="Nama Anda" required />
+            </div>
+            <div class="form-group">
+              <label>Perusahaan</label>
+              <input type="text" placeholder="Nama perusahaan" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Email</label>
+              <input type="email" placeholder="email@perusahaan.com" required />
+            </div>
+            <div class="form-group">
+              <label>Nomor Telepon</label>
+              <input type="tel" placeholder="08xxxxxxxxxx" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Fitur yang Diminati</label>
+            <select>
+              <option value="">-- Pilih Fitur SM3 --</option>
+              <option>SM3 — Monitoring Mesin Real-Time</option>
+              <option>SM3 — Predictive Maintenance</option>
+              <option>SM3 — Safety Distance Monitoring</option>
+              <option>SM3 — Paket Lengkap</option>
+              <option>Konsultasi Umum / Custom</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Pesan / Deskripsi Kebutuhan</label>
+            <textarea rows="4" placeholder="Ceritakan kebutuhan monitoring Anda..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit magnetic glow-effect">Kirim Pesan →</button>
+          <div class="form-success" id="formSuccess">✓ Pesan berhasil dikirim! Kami akan menghubungi Anda segera.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand reveal">
+        <div class="footer-logo">
+          <img src="../hikari-dea-frontend/src/assets/logo.png" alt="Logo" style="width:32px;height:32px;object-fit:contain" onerror="this.style.display='none'" />
+          <span>Tejas Technology</span>
+        </div>
+        <p class="footer-desc">Solusi monitoring mesin industri cerdas untuk mendukung efisiensi dan keamanan produksi.</p>
+      </div>
+      <div class="footer-links reveal">
+        <div class="footer-col">
+          <div class="footer-col-title">SM3 Features</div>
+          <a href="#products">Monitoring Mesin</a>
+          <a href="#products">Prediksi Maintenance</a>
+          <a href="#products">Safety Distance</a>
+        </div>
+        <div class="footer-col">
+          <div class="footer-col-title">Perusahaan</div>
+          <a href="#about">Tentang Kami</a>
+          <a href="#why-us">Keunggulan</a>
+          <a href="#contact">Kontak</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>© 2026 Tejas Technology. All rights reserved.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/6280000000000" class="floating-wa magnetic pulse-anim" target="_blank" rel="noopener noreferrer" aria-label="Chat WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- TILT JS LIBRARY -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.0/vanilla-tilt.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

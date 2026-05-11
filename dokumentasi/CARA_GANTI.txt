@@ -1,0 +1,13 @@
+CARA MENAMBAH FOTO DAN VIDEO UNTUK PRESENTASI:
+===============================================
+
+1. Siapkan file video dan foto presentasi Anda.
+2. Pindahkan atau copy file-file tersebut ke dalam folder "dokumentasi" ini.
+3. Ubah nama file Anda agar sesuai dengan yang ada di kodingan website, yaitu:
+   - "video-1.mp4" (Untuk Video Presentasi Konsep)
+   - "foto-1.jpg"  (Untuk Foto Desain Prototype)
+   - "foto-2.jpg"  (Untuk Foto Uji Coba Sensor)
+   - "video-2.mp4" (Untuk Video Simulasi Dashboard)
+
+CATATAN:
+Jika nama atau format file Anda berbeda (misalnya .png atau nama lain), Anda bisa menggantinya di file `index.html` pada baris ke-295 ke bawah. Cari tulisan `src="dokumentasi/...` dan ubah sesuai nama file Anda.
